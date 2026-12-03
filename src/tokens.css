@@ -1,0 +1,79 @@
+/* Tokens del Figma de Artemisa (rHa4pUkamQdxBvKkhi3xCO · 01 Sistema · Lomos Libres).
+   Colores medidos del logo: cobalto #0041D1, rojo extrusión ≈ #F93931. No poner valores sueltos en componentes. */
+:root {
+  /* Primitivas */
+  --cobalto-500: #0041d1;
+  --cobalto-600: #0035b0;
+  --rojo-500: #f93931;
+  --tinta-900: #0b1033;
+  --tinta-700: #232a57;
+  --tinta-noche: #00123f;
+  --papel-100: #fff4df;
+  --papel-50: #fffaf0;
+  --amarillo-400: #ffc82e;
+  --amarillo-200: #ffe08a;
+  --gris-azul: #5a6082;
+  --hielo-200: #b9cbff;
+  --hielo-100: #dce6ff;
+
+  /* Superficie «papel» (tarjetas, armador) */
+  --sup-papel: var(--papel-100);
+  --sup-papel-blanco: var(--papel-50);
+  --sup-papel-fg: var(--tinta-900);
+  --sup-papel-line: var(--tinta-900);
+  --sup-papel-muted: var(--gris-azul);
+  --sup-papel-azul: var(--cobalto-500);
+  --sup-papel-rojo: var(--rojo-500);
+  --sup-seleccion: var(--cobalto-500);
+
+  /* Tipografía (autoalojada en /public/fonts) */
+  --f-display: 'Bungee', 'Arial Black', Impact, sans-serif;
+  --f-cuerpo: 'Archivo', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --f-mono: 'Space Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+
+  /* Espaciado (variables «espacio» del Figma) */
+  --e-4: 4px;
+  --e-8: 8px;
+  --e-12: 12px;
+  --e-16: 16px;
+  --e-20: 20px;
+  --e-24: 24px;
+  --e-32: 32px;
+  --e-40: 40px;
+  --e-48: 48px;
+  --e-56: 56px;
+  --e-64: 64px;
+  --e-80: 80px;
+  --e-96: 96px;
+  --e-120: 120px;
+
+  /* Trazos y radios: ángulos rectos; solo el sello es redondo */
+  --trazo: 2px;
+  --radio-pill: 999px;
+
+  /* Layout */
+  --max: 1440px;
+  --gutter: 24px;
+  --franja-h: 28px;
+  --cab-h: 64px;
+  --barra-h: 78px;
+
+  /* Movimiento (04 Interacciones) */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --d-tarjeta: 180ms;
+  --d-chip: 160ms;
+  --d-boton: 150ms;
+  --d-pulsado: 80ms;
+  --d-hoja: 300ms;
+  --d-barra: 240ms;
+  --d-cinta: 29s;
+}
+
+@media (min-width: 1100px) {
+  :root {
+    --gutter: 80px;
+    --franja-h: 32px;
+    --cab-h: 80px;
+  }
+}

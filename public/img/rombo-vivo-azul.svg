@@ -1,0 +1,35 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="160" height="160" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Patr&#195;&#179;n rombo" clip-path="url(#clip0_0_543)">
+<rect width="160" height="160" fill="#0041D1"/>
+<path id="Rombo 0-0" d="M80 0L160 80L80 160L0 80L80 0Z" fill="#F93931"/>
+<path id="Rombo 0-1" d="M80 20L140 80L80 140L20 80L80 20Z" fill="#FFFAF0"/>
+<path id="Rombo 0-2" d="M80 40L120 80L80 120L40 80L80 40Z" fill="#0041D1"/>
+<path id="Rombo 0-3" d="M80 58L102 80L80 102L58 80L80 58Z" fill="#F93931"/>
+<circle id="Centro 0" cx="80" cy="80" r="8" fill="#FFFAF0"/>
+<path id="Rombo 1-0" d="M0 -80L80 0L0 80L-80 0L0 -80Z" fill="#F93931"/>
+<path id="Rombo 1-1" d="M0 -60L60 0L0 60L-60 0L0 -60Z" fill="#FFFAF0"/>
+<path id="Rombo 1-2" d="M0 -40L40 0L0 40L-40 0L0 -40Z" fill="#0041D1"/>
+<path id="Rombo 1-3" d="M0 -22L22 0L0 22L-22 0L0 -22Z" fill="#F93931"/>
+<circle id="Centro 1" r="8" fill="#FFFAF0"/>
+<path id="Rombo 2-0" d="M160 -80L240 0L160 80L80 0L160 -80Z" fill="#F93931"/>
+<path id="Rombo 2-1" d="M160 -60L220 0L160 60L100 0L160 -60Z" fill="#FFFAF0"/>
+<path id="Rombo 2-2" d="M160 -40L200 0L160 40L120 0L160 -40Z" fill="#0041D1"/>
+<path id="Rombo 2-3" d="M160 -22L182 0L160 22L138 0L160 -22Z" fill="#F93931"/>
+<circle id="Centro 2" cx="160" r="8" fill="#FFFAF0"/>
+<path id="Rombo 3-0" d="M0 80L80 160L0 240L-80 160L0 80Z" fill="#F93931"/>
+<path id="Rombo 3-1" d="M0 100L60 160L0 220L-60 160L0 100Z" fill="#FFFAF0"/>
+<path id="Rombo 3-2" d="M0 120L40 160L0 200L-40 160L0 120Z" fill="#0041D1"/>
+<path id="Rombo 3-3" d="M0 138L22 160L0 182L-22 160L0 138Z" fill="#F93931"/>
+<circle id="Centro 3" cy="160" r="8" fill="#FFFAF0"/>
+<path id="Rombo 4-0" d="M160 80L240 160L160 240L80 160L160 80Z" fill="#F93931"/>
+<path id="Rombo 4-1" d="M160 100L220 160L160 220L100 160L160 100Z" fill="#FFFAF0"/>
+<path id="Rombo 4-2" d="M160 120L200 160L160 200L120 160L160 120Z" fill="#0041D1"/>
+<path id="Rombo 4-3" d="M160 138L182 160L160 182L138 160L160 138Z" fill="#F93931"/>
+<circle id="Centro 4" cx="160" cy="160" r="8" fill="#FFFAF0"/>
+</g>
+<defs>
+<clipPath id="clip0_0_543">
+<rect width="160" height="160" fill="white"/>
+</clipPath>
+</defs>
+</svg>
