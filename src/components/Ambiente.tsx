@@ -22,7 +22,7 @@ export function Ambiente() {
             <div className="collage__marco caja-ext">
               <img className="collage__foto" src={asset('img/amb-local.webp')} alt="Salón de Lomos Libres con luces colgantes, mural y un lomo saltado en primer plano" width="1400" height="846" loading="lazy" />
             </div>
-            <figcaption className="t-mono-s collage__cap">01 — El salón</figcaption>
+            <figcaption className="t-mono-s collage__cap">01 — En el salón</figcaption>
           </figure>
 
           <figure className="collage__f collage__f--pase" data-reveal>
