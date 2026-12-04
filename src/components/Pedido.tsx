@@ -99,7 +99,7 @@ export function Pedido() {
                   </button>
                 ))}
               </div>
-              <p className="t-cuerpo-s paso__nota">Niveles propuestos para el demo, aún no confirmados por el local. El ají no cambia el precio.</p>
+              <p className="t-cuerpo-s paso__nota">El ají va a tu gusto y no cambia el precio.</p>
             </fieldset>
             <fieldset className="paso">
               <legend className="t-mono paso__et">4 — Acompaña</legend>

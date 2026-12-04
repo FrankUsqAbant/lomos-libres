@@ -34,28 +34,21 @@ export function Ubicacion() {
             <div className="horario" data-reveal>
               <div className="horario__tit">
                 <h3 className="t-h3 ext">HORARIO</h3>
-                <span className="etq etq--borde">Referencial</span>
-              </div>
-              {/* Sin días ni horas: las fuentes públicas se contradicen (INFO.md §3). */}
+                              </div>
               <div className="horario__fila">
-                <span className="t-mono horario__dia">Días y horas</span>
-                <span className="etq etq--borde">Por confirmar</span>
+                <span className="t-mono horario__dia">Consulta el horario</span>
+                <a className="etq etq--borde" href={`tel:${NEGOCIO.telefono.split(' ').join('')}`}>{NEGOCIO.telefono}</a>
               </div>
-              <p className="t-cuerpo-s horario__nota">Horario referencial · por confirmar. Las fuentes públicas (Deliver, Google Maps) no coinciden; confirma por teléfono antes de ir.</p>
             </div>
           </div>
-          <a className="mapa caja-ext" href={NEGOCIO.comoLlegar} target="_blank" rel="noopener noreferrer" aria-label={`Cómo llegar a ${NEGOCIO.direccion} (abre Google Maps)`} data-reveal>
-            <span className="mapa__trama" aria-hidden="true" />
+          <div className="mapa caja-ext" data-reveal>
+            <iframe className="mapa__osm" title={`Mapa: ${NEGOCIO.direccion}, Cajamarca`} src={`https://www.openstreetmap.org/export/embed.html?bbox=${NEGOCIO.coords.lng - 0.004}%2C${NEGOCIO.coords.lat - 0.003}%2C${NEGOCIO.coords.lng + 0.004}%2C${NEGOCIO.coords.lat + 0.003}&layer=mapnik&marker=${NEGOCIO.coords.lat}%2C${NEGOCIO.coords.lng}`} loading="lazy" referrerPolicy="no-referrer" />
             <span className="mapa__ficha caja-ext">
-              <span className="etq etq--tinta">Mapa por integrar</span>
               <span className="t-h3 mapa__h">JR. ARNALDO MÁRQUEZ 365</span>
               <span className="t-cuerpo-m">{NEGOCIO.urbanizacion}</span>
-              <span className="t-dato mapa__coords">
-                {NEGOCIO.coords.lat}, {NEGOCIO.coords.lng}
-              </span>
-              <span className="accion t-nav">Cómo llegar <Flecha /></span>
+              <a className="accion t-nav" href={NEGOCIO.comoLlegar} target="_blank" rel="noopener noreferrer" aria-label={`Cómo llegar a ${NEGOCIO.direccion} (abre Google Maps)`}>Cómo llegar <Flecha /></a>
             </span>
-          </a>
+          </div>
         </div>
       </div>
     </section>
