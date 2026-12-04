@@ -1,8 +1,9 @@
-import { EncabezadoSeccion, Wordmark } from './ui';
+import { asset } from '../lib/asset';
+import { EncabezadoSeccion } from './ui';
 
 /**
  * Sección Ambiente: tratamiento gráfico en la identidad del Figma
- * (patrón chicha, Bungee, azul/rojo). Sin fotos de terceros ni de personas.
+ * Fotos del Instagram oficial @lomos.libres (sin rostros reconocibles) + placa tipográfica «Jr. Lomos Libres».
  * Los letreros evocado («Pase casero», «Jr. Lomos Libres», cocina abierta)
  * salen de descripciones públicas del local, no de fotografías de creadores.
  */
@@ -18,27 +19,17 @@ export function Ambiente() {
         />
         <div className="collage">
           <figure className="collage__f collage__f--neon" data-reveal>
-            <div className="collage__marco caja-ext" aria-hidden="true">
-              <div className="cartel cartel--neon">
-                <span className="cartel__trama" />
-                <Wordmark tam="m" className="cartel__wm" />
-                <span className="cartel__chip">Cajamarca · desde 2021</span>
-              </div>
+            <div className="collage__marco caja-ext">
+              <img className="collage__foto" src={asset('img/amb-local.webp')} alt="Salón de Lomos Libres con luces colgantes, mural y un lomo saltado en primer plano" width="1400" height="846" loading="lazy" />
             </div>
-            <figcaption className="t-mono-s collage__cap">01 — Lomos Libres</figcaption>
+            <figcaption className="t-mono-s collage__cap">01 — El salón</figcaption>
           </figure>
 
           <figure className="collage__f collage__f--pase" data-reveal>
-            <div className="collage__marco caja-ext" aria-hidden="true">
-              <div className="cartel cartel--pase">
-                <span className="cartel__trama" />
-                <p className="cartel__rotulo ext">
-                  <span>PASE</span>
-                  <span>CASERO</span>
-                </p>
-              </div>
+            <div className="collage__marco caja-ext">
+              <img className="collage__foto" src={asset('img/amb-wok2.webp')} alt="Lomo saltándose al wok con llama alta" width="680" height="958" loading="lazy" />
             </div>
-            <figcaption className="t-mono-s collage__cap">03 — Pase casero</figcaption>
+            <figcaption className="t-mono-s collage__cap">03 — Al wok</figcaption>
           </figure>
 
           <figure className="collage__f collage__f--cubierta" data-reveal>
@@ -60,14 +51,8 @@ export function Ambiente() {
           </figure>
 
           <figure className="collage__f collage__f--fettu" data-reveal>
-            <div className="collage__marco caja-ext" aria-hidden="true">
-              <div className="cartel cartel--cocina">
-                <span className="cartel__trama" />
-                <p className="cartel__rotulo ext">
-                  <span>COCINA</span>
-                  <span>ABIERTA</span>
-                </p>
-              </div>
+            <div className="collage__marco caja-ext">
+              <img className="collage__foto" src={asset('img/amb-wok.webp')} alt="Fogonazo del wok en la cocina abierta" width="1020" height="762" loading="lazy" />
             </div>
             <figcaption className="t-mono-s collage__cap">02 — Cocina abierta</figcaption>
           </figure>
