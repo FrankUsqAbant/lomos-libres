@@ -490,6 +490,12 @@ fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
 .linea__n { font-weight: 600; font-size: 16px; line-height: 24px; }
 .linea__d { font-size: 14px; line-height: 20px; color: var(--gris-azul); }
 .linea__p { width: 60px; text-align: right; white-space: nowrap; }
+/* En cajas angostas el nombre va arriba, solo: al lado quedaba tapado por el botón «−». */
+@media (max-width: 389px), (min-width: 1100px) {
+  .linea { flex-wrap: wrap; }
+  .linea__info { flex: 1 0 100%; }
+  .linea__p { margin-left: auto; }
+}
 .stepper { display: flex; align-items: center; }
 .stepper__b { width: 40px; height: 40px; display: grid; place-items: center; background: var(--papel-50); border: var(--trazo) solid var(--tinta-900); font-weight: 800; font-size: 18px; line-height: 18px; transition: background-color 120ms; }
 .stepper__b:hover { background: var(--papel-100); }
